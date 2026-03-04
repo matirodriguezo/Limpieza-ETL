@@ -1,0 +1,8 @@
+id,nombre,fecha,edad,ciudad
+1,Matias,2023-01-01,21.0,Concepcion
+2,Ana,,25.0,Los Angeles
+2,Ana,2023-01-01,25.0,Los Angeles
+3,Rocio,,30.0,Santiago
+4,Luis,,24.6,Conce
+5,Anonimo,2023-08-20,22.0,Valdivia
+6,Pedro,,24.6,Concepcion
